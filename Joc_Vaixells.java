@@ -4,6 +4,7 @@ import java.util.Scanner;
 public class Joc_Vaixells {
     public static void main(String[] args) {
         // Joc d'enfonsar vaixells
+        // comentari canvi
 
 
         Scanner llegir = new Scanner(System.in);
@@ -11,10 +12,7 @@ public class Joc_Vaixells {
         String coordenada;
 
 
-        // ALEATORI COMENTAT PER PROVAR ES POT TREURE PER PROVAR
-        // int filaAleatoria = (int) (Math.random() * 4); // 0..3
-        // int colAleatoria = (int) (Math.random() * 4);  // 0..3
- 
+     
         int filaAleatoria = (int) (Math.random() * 4);// 0..3
         int colAleatoria = (int) (Math.random() * 4);  // 0..3
 
