@@ -91,6 +91,7 @@ public class Joc_Vaixells {
 
         } while (!opcio.equals(coordenada));
 
+        System.out.println("Gràcies per jugar!");
 
         llegir.close();
     }
