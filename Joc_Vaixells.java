@@ -85,7 +85,7 @@ public class Joc_Vaixells {
                 }
                 System.out.println("GUANYAT: TOCAT I ENFONSAT");
             } else {
-                System.out.println("AIGUA");
+                System.out.println("AIGUA! Torna-ho a provar.");    // Canvi fet des de la segona compte
             }
 
 
